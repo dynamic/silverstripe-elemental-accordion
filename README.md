@@ -14,7 +14,6 @@ A block that displays content in collapsable panels.
 * dnadesign/silverstripe-elemental: ^6
 * dynamic/silverstripe-elemental-baseobject: ^6
 * jonom/focuspoint: ^6.0
-* silverstripe/graphql: ^6.0
 * symbiote/silverstripe-gridfieldextensions: ^5
 
 ## Installation
